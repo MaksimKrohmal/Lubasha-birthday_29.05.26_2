@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover"/>
+  <title>Люба · 29.05.2026</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌹</text></svg>"/>
+  <!-- OG / Social preview -->
+  <meta property="og:type"        content="website"/>
+  <meta property="og:title"       content="Для тебя · 29.05.2026"/>
+  <meta property="og:description" content="Письмо через 2 700 км. С Днём Рождения, Зайка ❤"/>
+  <meta property="og:image"       content="photos/hero-1.jpg"/>
+  <meta name="twitter:card"       content="summary_large_image"/>
+  <meta name="twitter:title"      content="Для тебя · 29.05.2026"/>
+  <meta name="twitter:image"      content="photos/hero-1.jpg"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Cormorant+Infant:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/main.css"/>
+</head>
+<body>
+
+<canvas id="confetti-canvas" aria-hidden="true"></canvas>
+<div id="petal-layer" aria-hidden="true"></div>
+
+<button id="audio-btn" aria-label="Музыка">
+  <span class="ab-icon">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+      <path d="M2 5.5h2.5l3.5-3v11l-3.5-3H2V5.5z" fill="rgba(242,236,224,0.7)"/>
+      <path d="M11 5a3 3 0 0 1 0 6" stroke="rgba(242,236,224,0.7)" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+    </svg>
+  </span>
+  <span class="ab-waves" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+</button>
+
+<!-- ══════════════════════════════════════════
+     ACT 0 — OPENING
+══════════════════════════════════════════ -->
+<div id="act-opening" role="dialog" aria-modal="true" aria-label="Открыть письмо">
+<div class="section-eyebrow" style="justify-content:center">29 · 05 · 1989</div>
+ <!--  <p class="op-date">— 29 · 05 · 1989 —</p>  -->
+  <div class="op-line"></div>
+  <h1 class="op-title">Для тебя</h1>
+  <p class="op-sub"><!-- Письмо из параллельной вселенной --></p>
+  <button class="op-btn" id="open-btn">Открыть</button>
+  <p class="op-tap-hint">или коснись экрана</p>
+</div>
+
+<!-- ══════════════════════════════════════════
+     MAIN
+══════════════════════════════════════════ -->
+<div id="main">
+
+<!-- ── ACT 1: HERO ── -->
+<section id="hero">
+  <div class="hero-film" aria-hidden="true">
+    <div class="hero-slide active" style="background-image:url('photos/hero-1.jpg')"></div>
+    <div class="hero-slide" style="background-image:url('photos/hero-2.jpg');background-position:center 15%"></div>
+    <div class="hero-slide" style="background-image:url('photos/hero-3.jpg');background-position:center 10%"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-counter-row">
+      <span>29 мая</span>
+      <span style="opacity:.3; margin: 0 4px">·</span>
+      <span>1989</span>
+      <span style="opacity:.3; margin: 0 8px">—</span>
+      <span>37 лет</span>
+    </div>
+    <h2 class="hero-name">
+      Зайка,
+      <em>С Днём Рождения</em>
+    </h2>
+    <p class="hero-tagline">Моя любовь. Моя жизнь. Мой человек. ❤</p>
+  </div>
+  <div class="hero-scroll" aria-hidden="true">
+    <div class="hero-scroll-line"></div>
+    <span>scroll</span>
+  </div>
+</section>
+
+<!-- ── ACT 2: LETTER + POLAROIDS ── -->
+<section id="letter">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-eyebrow">Из Одессы — в Валенсию</div>
+      <h2 class="section-title">Письмо для тебя</h2>
+    </div>
+
+    <div class="letter-layout">
+
+      <!-- left: text -->
+      <div class="letter-left reveal" style="--d:.15s">
+        <!-- mini svg map -->
+        <svg viewBox="0 0 460 100" class="letter-map-svg" aria-hidden="true">
+          <defs>
+            <path id="arc" d="M 60 72 Q 230 8 400 72"/>
+            <linearGradient id="arcG" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#b87333"/><stop offset="100%" stop-color="#d4945a"/>
+            </linearGradient>
+          </defs>
+          <path d="M 60 72 Q 230 8 400 72" stroke="url(#arcG)" stroke-width="1" fill="none" stroke-dasharray="5 5" opacity=".5"/>
+          <text font-family="'EB Garamond',serif" font-size="10" font-style="italic" fill="#b87333" opacity=".7">
+            <textPath href="#arc" startOffset="50%" text-anchor="middle">2 700 км · и всё равно рядом</textPath>
+          </text>
+          <g transform="translate(60,72)">
+            <circle r="5" fill="#b87333"/>
+            <circle r="5" fill="none" stroke="#b87333" stroke-width="1.5" opacity=".4">
+              <animate attributeName="r" from="5" to="18" dur="2.5s" repeatCount="indefinite"/>
+              <animate attributeName="opacity" from=".5" to="0" dur="2.5s" repeatCount="indefinite"/>
+            </circle>
+            <text y="-12" text-anchor="middle" font-family="'EB Garamond',serif" font-size="10" font-style="italic" fill="rgba(242,236,224,.5)">Одесса 🇺🇦</text>
+            <text y="18" text-anchor="middle" font-family="'Jost',sans-serif" font-size="7" fill="rgba(184,115,51,.6)" letter-spacing="1">я тут — жду</text>
+          </g>
+          <g transform="translate(400,72)">
+            <circle r="5" fill="#d4945a"/>
+            <circle r="5" fill="none" stroke="#d4945a" stroke-width="1.5" opacity=".4">
+              <animate attributeName="r" from="5" to="18" dur="2.5s" begin="1.25s" repeatCount="indefinite"/>
+              <animate attributeName="opacity" from=".5" to="0" dur="2.5s" begin="1.25s" repeatCount="indefinite"/>
+            </circle>
+            <text y="-12" text-anchor="middle" font-family="'EB Garamond',serif" font-size="10" font-style="italic" fill="rgba(242,236,224,.5)">Валенсия 🇪🇸</text>
+            <text y="18" text-anchor="middle" font-family="'Jost',sans-serif" font-size="7" fill="rgba(212,148,90,.6)" letter-spacing="1">ты тут — сияешь</text>
+          </g>
+          <text font-size="12" fill="#d4945a" opacity=".8">❤
+            <animateMotion dur="7s" repeatCount="indefinite"><mpath href="#arc"/></animateMotion>
+          </text>
+        </svg>
+
+        <div class="letter-body">
+          <p id="letter-p1" class="letter-para"><span class="tw-text"></span><span class="tw-cursor">|</span></p>
+          <p id="letter-p2" class="letter-para" style="display:none"><span class="tw-text"></span><span class="tw-cursor" style="display:none">|</span></p>
+          <p id="letter-p3" class="letter-para" style="display:none"><span class="tw-text"></span><span class="tw-cursor" style="display:none">|</span></p>
+          <p id="letter-p4" class="letter-para" style="display:none"><span class="tw-text"></span><span class="tw-cursor" style="display:none">|</span></p>
+          <p id="letter-p5" class="letter-para" style="display:none"><span class="tw-text"></span><span class="tw-cursor" style="display:none">|</span></p>
+        </div>
+
+        <div class="letter-sig" id="letter-sig">
+          <span class="letter-sig-line"></span>
+          <span class="letter-sig-name">Твой Максим ❤</span>
+        </div>
+      </div>
+
+      <!-- right: polaroids -->
+      <div class="polaroids reveal" style="--d:.3s">
+        <div class="polaroid" style="--r:-2deg">
+          <img src="photos/timeline-1.jpg" alt="" loading="lazy"/>
+          <p class="polaroid-caption">8 декабря 2018</p>
+        </div>
+        <div class="polaroid" style="--r:1.8deg">
+          <img src="photos/timeline-2.jpg" alt="" loading="lazy"/>
+          <p class="polaroid-caption">12 июня 2021</p>
+        </div>
+        <div class="polaroid" style="--r:-1.2deg">
+          <img src="photos/love-portrait.jpg" alt="" loading="lazy"/>
+          <p class="polaroid-caption">Она такая ❤</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── ACT 3: COUNTER ── -->
+<section id="counter">
+  <div class="container" style="text-align:center">
+    <div class="reveal">
+      <div class="section-eyebrow" style="justify-content:center">Ты украшаешь этот мир уже</div>
+      <h2 class="section-title">Каждая секунда — бесценна</h2>
+    </div>
+    <p class="counter-phrase reveal" style="--d:.1s"><!-- Где-то считают деньги. Я считаю секунды рядом с тобой. --></p>
+    <div class="counter-grid reveal" style="--d:.2s" id="counter-grid">
+      <div class="counter-item">
+        <span class="counter-num" id="cnt-years">37</span>
+        <span class="counter-label" id="lbl-years">лет</span>
+      </div>
+      <div class="counter-item">
+        <span class="counter-num" id="cnt-months">00</span>
+        <span class="counter-label" id="lbl-months">месяцев</span>
+      </div>
+      <div class="counter-item">
+        <span class="counter-num" id="cnt-days">00</span>
+        <span class="counter-label" id="lbl-days">дней</span>
+      </div>
+      <div class="counter-item">
+        <span class="counter-num" id="cnt-hours">00</span>
+        <span class="counter-label" id="lbl-hours">часов</span>
+      </div>
+      <div class="counter-item">
+        <span class="counter-num" id="cnt-mins">00</span>
+        <span class="counter-label" id="lbl-mins">минут</span>
+      </div>
+      <div class="counter-item">
+        <span class="counter-num" id="cnt-secs">00</span>
+        <span class="counter-label" id="lbl-secs">секунд</span>
+      </div>
+    </div>
+    <p class="counter-sub reveal" style="--d:.35s">И каждую секунду ты всё равно права 😄</p>
+  </div>
+</section>
+
+<!-- ── ACT 4: STAR MAP GALLERY ── -->
+<section id="gallery">
+  <div class="star-header reveal">
+    <div class="section-eyebrow" style="justify-content:center">Созвездие моментов</div>
+    <h2 class="section-title" style="text-align:center">Она такая</h2>
+    <p style="text-align:center;font-family:'Cormorant Infant',serif;font-style:italic;color:rgba(242,236,224,.3);font-size:1rem">
+      Найди звёзды и зажги воспоминания
+    </p>
+  </div>
+
+  <div class="star-field-wrap" id="star-field-wrap">
+    <canvas class="star-canvas" id="star-canvas"></canvas>
+    <div class="star-field" id="star-field"></div>
+  </div>
+  <!--   <p class="star-hint">← тяни звёздную карту →</p> -->
+      <p style="text-align:center;font-family:'Cormorant Infant',serif;font-style:italic;color:rgba(242,236,224,.3);font-size:1rem">
+      ← тяни звёздную карту →
+    </p>
+
+  <!-- lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" hidden>
+    <button id="lb-close" class="lightbox-close" aria-label="Закрыть">&times;</button>
+    <div class="lightbox-img-wrap"><img id="lb-img" src="" alt=""/></div>
+    <p class="lightbox-caption" id="lb-cap"></p>
+  </div>
+</section>
+
+<!-- ── ACT 5: TIMELINE ── -->
+<section id="timeline">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-eyebrow">Восемь лет вместе</div>
+      <h2 class="section-title">Наша история</h2>
+    </div>
+
+    <div class="timeline-track">
+      <div class="timeline-spine">
+        <div class="timeline-fill" id="tl-fill"></div>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-media">
+          <div class="tl-img-wrap"><img src="photos/timeline-1.jpg" alt="Первое фото вместе" loading="lazy"/></div>
+        </div>
+        <div class="tl-spine-col"><div class="tl-dot"></div></div>
+        <div class="tl-text">
+          <time class="tl-date">8 декабря 2018</time>
+          <h3 class="tl-title">Всё началось...</h3>
+          <p class="tl-desc">Наше первое совместное фото. Мы ещё не знали, что это — навсегда.</p>
+        </div>
+      </div>
+
+      <div class="tl-item reveal" style="--d:.1s">
+        <div class="tl-media">
+          <div class="tl-img-wrap"><img src="photos/timeline-2.jpg" alt="Роспись" loading="lazy"/></div>
+        </div>
+        <div class="tl-spine-col"><div class="tl-dot"></div></div>
+        <div class="tl-text">
+          <time class="tl-date">12 июня 2021</time>
+          <h3 class="tl-title">Мы сказали «да»</h3>
+          <p class="tl-desc">Официально. Печать поставлена. Обратного пути нет — и слава Богу. 💍</p>
+        </div>
+      </div>
+
+      <div class="tl-item reveal" style="--d:.2s">
+        <div class="tl-media">
+          <div class="tl-img-wrap"><img src="photos/timeline-3.jpg" alt="Свадьба" loading="lazy"/></div>
+        </div>
+        <div class="tl-spine-col"><div class="tl-dot"></div></div>
+        <div class="tl-text">
+          <time class="tl-date">26 июня 2021</time>
+          <h3 class="tl-title">Праздник мечты</h3>
+          <p class="tl-desc">Ты продумала эту свадьбу до последней салфетки. Ты создала сказку, которая до сих пор греет душу.</p>
+        </div>
+      </div>
+
+      <div class="tl-item reveal" style="--d:.25s">
+        <div class="tl-media">
+          <div class="tl-img-wrap"><img src="photos/timeline-3-1.jpg" alt="Мечты" loading="lazy"/></div>
+        </div>
+        <div class="tl-spine-col"><div class="tl-dot"></div></div>
+        <div class="tl-text">
+          <time class="tl-date">Мечты должны сбываться</time>
+          <h3 class="tl-title">... ✈️</h3>
+          <p class="tl-desc">И будут сбываться.</p>
+        </div>
+      </div>
+
+      <div class="tl-item reveal" style="--d:.3s">
+        <div class="tl-media">
+          <div class="tl-img-wrap"><img src="photos/timeline-4.jpg" alt="Вместе" loading="lazy"/></div>
+        </div>
+        <div class="tl-spine-col"><div class="tl-dot"></div></div>
+        <div class="tl-text">
+          <time class="tl-date">Почти 8 лет</time>
+          <h3 class="tl-title">Вредная. Упрямая. Моя.</h3>
+          <p class="tl-desc">Иногда бесишь до безумия. Каждую секунду восхищаешь. Никогда не надоедаешь. Безумно люблю тебя — именно такой. ❤</p>
+        </div>
+      </div>
+
+      <div class="tl-item tl-future reveal" style="--d:.35s">
+        <div class="tl-media">
+          <div class="tl-future-box">
+            <span class="tl-future-q">?</span>
+            <p class="tl-future-hint">Здесь будет<br>наше следующее фото</p>
+          </div>
+        </div>
+        <div class="tl-spine-col"><div class="tl-dot"></div></div>
+        <div class="tl-text">
+          <time class="tl-date">∞ · Будущее</time>
+          <h3 class="tl-title">Дальше — больше</h3>
+          <p class="tl-desc">Здесь будет наша следующая история.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── ACT 6: VIDEO ── -->
+<section id="video-section">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <div class="section-eyebrow" style="justify-content:center">Какая она</div>
+      <h2 class="section-title" style="text-align:center">Смотри</h2>
+    </div>
+    <div class="video-wrap reveal" style="--d:.15s">
+      <video controls playsinline preload="metadata" aria-label="Видео о Любе">
+        <source src="video/video1.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</section>
+
+<!-- ── ACT 6.5: 37 REASONS ── -->
+<section id="reasons">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-eyebrow">Перевернись</div>
+      <h2 class="section-title">37 причин,<br>почему я тебя люблю</h2>
+      <p class="reasons-intro">Нажимай на карточки — они откроются</p>
+    </div>
+    <div class="reasons-grid reveal" style="--d:.2s" id="reasons-grid"></div>
+  </div>
+</section>
+
+<!-- ── ACT 7: QUIZ ── -->
+<section id="quiz">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <div class="section-eyebrow" style="justify-content:center">Интерактивная игра</div>
+      <h2 class="section-title" style="text-align:center">Факты о Любе</h2>
+      <p class="quiz-intro reveal" style="text-align:center;--d:.1s">Ты думаешь, что знаешь себя? Проверим! 😄</p>
+    </div>
+    <div class="quiz-card reveal" style="--d:.2s">
+      <div id="quiz-content">
+        <div class="quiz-progress-track"><div class="quiz-progress-fill" id="quiz-progress"></div></div>
+        <span class="quiz-q-num" id="quiz-q-num">Вопрос 1 из 9</span>
+        <p class="quiz-question" id="quiz-question"></p>
+        <div class="quiz-options" id="quiz-options"></div>
+        <p class="quiz-feedback" id="quiz-feedback"></p>
+        <button class="quiz-next-btn" id="quiz-next">
+          <span>Следующий вопрос</span><span>→</span>
+        </button>
+      </div>
+      <div class="quiz-result" id="quiz-result">
+        <span class="result-emoji" id="result-emoji">🏆</span>
+        <h3 class="result-title" id="result-title"></h3>
+        <p class="result-diagnosis" id="result-diagnosis"></p>
+        <div class="result-score" id="result-score"></div>
+        <div class="quiz-video-reveal" id="quiz-video-reveal">
+          <p class="video-reveal-label">🎁 Твой приз за прохождение!</p>
+          <div class="qvr-frame">
+            <video controls playsinline preload="metadata">
+              <source src="video/video2.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── ACT 8: FINALE SPLIT ── -->
+<section id="finale">
+  <div class="finale-split reveal">
+    <div class="finale-city">
+      <div class="finale-city-bg" style="background-image:url('photos/hero-1.jpg')"></div>
+      <div class="finale-city-content">
+        <span class="finale-city-name">Одесса · Украина 🇺🇦</span>
+        <h3 class="finale-city-title">Я тут.<br>Жду.</h3>
+        <p class="finale-city-sub">Думаю о тебе каждую секунду</p>
+      </div>
+    </div>
+    <div class="finale-divider" aria-hidden="true">
+      <div class="finale-divider-pulse"></div>
+    </div>
+    <div class="finale-city">
+      <div class="finale-city-bg" style="background-image:url('photos/gallery-6-1.jpg')"></div>
+      <div class="finale-city-content">
+        <span class="finale-city-name">Валенсия · Испания 🇪🇸</span>
+        <h3 class="finale-city-title">Ты там.<br>Сияешь.</h3>
+        <p class="finale-city-sub">И весь мир становится лучше</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="finale-message reveal" style="--d:.2s">
+      <span class="finale-distance">2 700 км — это расстояние. Ты — это направление.</span>
+      <p class="finale-quote">С Днём Рождения,<br>моя Зайка</p>
+      <p class="finale-body">
+        Это не просто поздравление. Это 2 700 километров абсолютной, концентрированной любви,
+        которая пробивается сквозь любые часовые пояса и границы прямо к тебе.
+        Закрой на секунду глаза — и ты почувствуешь, как крепко я тебя обнимаю.
+        <br><br>
+        Пусть твои 37 станут годом, когда сбывается то, о чём ты тихонько молчишь перед сном.
+        Будь такой же стильной, дерзкой, упрямой и умопомрачительно красивой.
+        <!-- И пусть утренний кофе никогда не остывает. -->
+        <br><br>
+        И пусть твой утренний кофе никогда не остывает, новые изящные вазы всегда находят своё идеальное место в доме, а жизнь подкидывает только те сюрпризы, от которых перехватывает дыхание.
+      </p>
+	  
+	        <p class="finale-epic" style="font-size: 1.3rem; font-weight: bold; color: var(--gold); margin-top: 25px;">Я люблю тебя. Каждой деталью своей души, каждой секундой нашей истории. Жду. Целую. И безумно скучаю.</p>
+	  
+      <p class="finale-sig">Твой Максим ❤</p>
+      <div class="finale-btns">
+        <a href="tg://resolve?domain=Maksim_Krohmal" class="finale-btn" target="_blank" rel="noopener">
+          <span>✈️</span><span>Спасибо 💕</span>
+        </a>
+        <a href="viber://chat?number=%2B380638939356" class="finale-btn">
+          <span>💬</span><span>Спасибо 💕</span>
+        </a>
+      </div>
+    </div>
+    <div class="finale-flowers reveal" style="--d:.4s">🌹🌸🌹🌸🌹</div>
+  </div>
+</section>
+
+<!-- ── CAPSULE ── -->
+<section id="capsule-section">
+  <div class="capsule-wrap reveal">
+    <span class="capsule-icon-lg">⏳</span>
+    <h3 class="capsule-title">Капсула времени</h3>
+    <p class="capsule-sub">Напиши себе одно желание на 38 лет.<br>Откроется 29 мая 2027.</p>
+
+    <div id="capsule-form" hidden>
+      <textarea id="capsule-input" placeholder="Дорогая 38-летняя я, хочу пожелать тебе..."></textarea>
+      <button id="capsule-save">Запечатать капсулу 🔒</button>
+    </div>
+
+    <div id="capsule-locked" class="capsule-state" hidden>
+      <span class="capsule-state-icon">🔒</span>
+      <p>Капсула запечатана.</p>
+      <span class="capsule-meta" id="capsule-locked-meta"></span>
+      <button id="capsule-reset" class="capsule-link">переписать</button>
+    </div>
+
+    <div id="capsule-open" class="capsule-state" hidden>
+      <span class="capsule-state-icon">💌</span>
+      <p>Год прошёл. Послание от тебя-прошлой:</p>
+      <blockquote class="capsule-message" id="capsule-message"></blockquote>
+    </div>
+  </div>
+</section>
+
+</div><!-- /main -->
+
+<script src="js/main.js"></script>
+</body>
+</html>
